@@ -31,3 +31,5 @@ My first step into the world of programming!
 
 
 Run the calculator in your terminal using `python rent_calculator.py` and enter the total rent, food, electricity bills, cleaning cost, and number of roommates to split the expenses.
+
+Happy coding!
